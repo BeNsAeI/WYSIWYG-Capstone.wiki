@@ -4,11 +4,11 @@ Weekly Updates:
 
 Week 1 (NA)<br />
 Week 2 (NA)<br />
-Week 3 <br />
-Week 4 <br />
-Week 5 <br />
-Week 6 <br />
-Week 7 <br />
-Week 8 <br />
-Week 9 <br />
-Week 10 <br />
+[Week 3](wiki/week3) <br />
+[Week 4](wiki/weekNA) <br />
+[Week 5](wiki/weekNA) <br />
+[Week 6](wiki/weekNA) <br />
+[Week 7](wiki/weekNA) <br />
+[Week 8](wiki/weekNA) <br />
+[Week 9](wiki/weekNA) <br />
+[Week 10](wiki/weekNA) <br />
