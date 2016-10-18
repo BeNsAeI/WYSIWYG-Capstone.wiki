@@ -4,5 +4,5 @@ Behnam Saeedi <br />
 Connor Sedwick <br />
 Colin Dorset <br />
 
-[Back](wiki/WYSIWYG)
+[Back](wiki/Home)
 
