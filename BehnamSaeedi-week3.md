@@ -22,28 +22,47 @@ Abstract was finished by Connor Sedwick and profe read by me. We followd in clas
 Furthermore, I had a person from outside of our group read our abstract and asked for his input.
 
 - Latex
-Latex was installed and used for creating our document. It is important to note that it is not 
+Latex was installed and used for creating our document. It is important to note that it is not neccessary to install tex-full since that would install about 40GB
+of random language packs!
 
 - Concept GUI demo (What to expect)
+A visual graphics was created in order to demonstrate our vision of the graphical user interface to our client
+
 - Problem Statement
+Problem statement was written and revised multiple times by all the members of the group
+
 - Problem statement and Abstract approval
+The problem statement and the abstract were approved by the client and group members and client signed the paper. The paper was later submitted to the dropoff location.
+
 - Group name
+A group name was selected: Visual Flow.
+
 - Weekly TA meeting setup (Doodle pull)
+A doodle pull was created in order to find a time which all of the members are free and able to attend the meeting. Later this information was communicated to the TA.
+The meeting time was setup at Friday 2:30 pm
+
 - Add people to repo
+Instructor, Co-Instructor, TA, Client and all of group members were added to github repository to contribute.
 
 Encountered Problems:
-- 
-- 
-- 
-- 
-- 
+- There was a mis communication with regads to due dat for this assignment. We thought this assignment is due after the TA meetings. 
+
 Possible Demos:
-- 
-- 
-- 
+- Currently there is a small animation of possible user interaction being developed with the graphical images that were created originally as demo.
+
 Upcomming week plans:
-- Meet with Prof. Li
-- Meet with group members for Wiki Page
-- Look for plausable python or XML GUIs solution
-- Meet with the TA
-- Get the github wiki page finished
+- Meet with Prof. Li:
+We need to meet with Professor li. This matter was communicated with him and he suggests Wednesday 3:00 pm however, one of the group members will not be able to 
+attend. So we decided to change the time.
+
+- Meet with group members for Wiki Page:
+Our group needs to get together to discuss distribution of work load and responsibilities of each member ASAP.
+
+- Look for plausable python or XML GUIs solution:
+We need to look into multiple possible solutions for designing our GUI. Currently the prefered solution is Python GUI.
+
+- Meet with the TA:
+This Friday we need to meet with TA at the day and time which was specified by the TA.
+
+- Get the github wiki page finished:
+Each member need to have their github wiki entries finished and submit their work by friday
