@@ -1,4 +1,4 @@
-Prior to week 3:
+#Prior to week 3:
 - Create a google drive and callender (for todo list):
 A google drive was created in order store the todo list. This todo list will help us to know what each member of the team has done. This drive also contains
 a document file with all our contact information (Name, phone number, emils, etc.) in it. hopefully this will help us to contact eachother eassily and keep in touch.
@@ -16,7 +16,7 @@ GitHub page was setup and our documents were pushed there. Some of the writing r
 We had to come up with a good date for planning sessions. We used this planning session to work on abstract and other required document.
 
 
-Week 3 Acheivments:
+#Week 3 Acheivments:
 - Abstract:
 Abstract was finished by Connor Sedwick and profe read by me. We followd in class instructions for the abstract with regards to its length and general scope.
 Furthermore, I had a person from outside of our group read our abstract and asked for his input.
@@ -47,10 +47,10 @@ Instructor, Co-Instructor, TA, Client and all of group members were added to git
 Encountered Problems:
 - There was a mis communication with regads to due dat for this assignment. We thought this assignment is due after the TA meetings. 
 
-Possible Demos:
+#Possible Demos:
 - Currently there is a small animation of possible user interaction being developed with the graphical images that were created originally as demo.
 
-Upcomming week plans:
+#Upcomming week plans:
 - Meet with Prof. Li:
 We need to meet with Professor li. This matter was communicated with him and he suggests Wednesday 3:00 pm however, one of the group members will not be able to 
 attend. So we decided to change the time.
