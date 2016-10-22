@@ -6,8 +6,8 @@ Planned Work:
 
 Problem statement:
 * Made a few edits to the Problem definition.
-** added an intro
-**edited grammar errors
+   * added an intro
+   *edited grammar errors
 
 Meeting with Dr. Li:
 *Due to scheduling conflicts we were unable to meet this week to discuss progress.
