@@ -1,4 +1,4 @@
-#Week 4 Acheivments:
+#Week 4 Achievments:
 -We contacted Prof. Li to come up with a date for a meeting, due to an emergency I could not make it to his recommended time for the meeting so we deccided to postpone 
 the meeting. 
 - Our doodle pull was updated to accomodate with our time of availability in order to meet with our group members and client
