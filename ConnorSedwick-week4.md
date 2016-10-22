@@ -3,3 +3,15 @@ Planned Work:
 * Meet with TA
 * Edit Problem statement and receive sign-off
 * Begin requirements document
+
+Problem statement:
+* Made a few edits to the Problem definition.
+** added an intro
+**edited grammar errors
+
+Meeting with Dr. Li:
+*Due to scheduling conflicts we were unable to meet this week to discuss progress.
+*Dr. Li would like to plan a meeting for next week.
+*Should print out edited problem statement for meeting.
+
+
