@@ -1,3 +1,3 @@
-Behnam Saeedi
-Connor Sedwick
-Collin Dorsett
+[Behnam Saeedi]
+[Connor Sedwick]
+[Collin Dorsett]
