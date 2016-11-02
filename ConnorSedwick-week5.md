@@ -13,3 +13,6 @@
 #Pending
 * Need to reschedule meeting with Dr. Li due to illness.
 
+#Work Log
+10/27/16: Created a template for our Requirements Document and wrote 70% of Introduction section, 90% of Overall Description section, 100% of current Specific Requirements section. 
+10/29/16: Met with Jon Doge at 2:30pm, discussed Requirements document specs. Submitted preliminary draft of Requirements document to Winters office.
