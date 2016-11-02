@@ -8,7 +8,6 @@
 * Meet with Dr. Li. (Was unable to meet last week due to stakeholder falling ill.)
 
 #Work Log
-10/27/16: Created a template for our Requirements Document and wrote 70% of Introduction section, 90% of Overall Description section, 100% of current Specific Requirements section.
-11/1/16: Requested team members read current requirements document and let me know about their preferred functional requirements to take ownership of.
-
+**11/1/16:** Requested team members read current requirements document and let me know about their preferred functional requirements to take ownership of. Edited Requirements document's Functional Requirements subsection with more functions/features. Changed document style to IEEEtran and modified attributed to achieve proper numerical sectioning. Requested Behnam or Collin contact Dr. Fuxin about scheduling a meeting for this week.
+**11/2/16:** Continued editing Requirements Doc. Added bold face to Glossary terms to make them stand out.
 
