@@ -1,4 +1,4 @@
-#Week 5 Achievments:
+#Week 5 Achievements:
 - We mannaged to finilize our Abstract
 - We added and modified the abstract to match our client's request
 - Client signed the abstract and the assignment was submitted

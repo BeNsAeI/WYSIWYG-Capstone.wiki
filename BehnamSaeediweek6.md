@@ -1,4 +1,4 @@
-#Week 6 Achievments:
+#Week 6 Achievements:
 - Requirments doecument: 
 - This document required us to get many of our definitions completed. The glossary will help us to explain our project better. 
 - The glossary is completed and all the terms are explained. These terms include some of the core functionalities of our system such as probing and channels. 
