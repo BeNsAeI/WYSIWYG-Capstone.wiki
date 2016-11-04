@@ -14,7 +14,7 @@
 - We had a hard time communicating with client, we had to go to his office and have a quick chat with him.
 - There are some miscommunications within the group and workload destribution for our document.
 - Connor Sedwick seems to getting a heavier load in tasks than all of us. I tried to increase my workload to compete with him and get level with amount of work he is doing.
-- Our third group member seems very disinterested in the project. Me and Connor are having a hard time communicating with him and this scews the workload towards us.
+- Our third group member seems very disinterested in the project. Me and Connor are having a hard time communicating with him and this skews the workload towards us.
 - 
 #Possible Demos:
 - The requirment document is ready and rendered into PDF. It is ready to vie, the signed version is submnitted at due date.
