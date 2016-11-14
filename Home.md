@@ -10,5 +10,5 @@ Week 2 (NA)<br />
 [Week 6](wiki/week6) <br />
 [Week 7](wiki/week7) <br />
 [Week 8](wiki/week8) <br />
-[Week 9](wiki/weekNA) <br />
-[Week 10](wiki/weekNA) <br />
+[Week 9](wiki/week9) <br />
+[Week 10](wiki/week10) <br />
