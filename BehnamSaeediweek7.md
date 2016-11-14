@@ -1,4 +1,4 @@
-#Week 6 Achievements:
+#Week 7 Achievements:
 - Requirments doecument was finished signed and submitted
 - a helper file was created in order to help with technical review
 - the technical review's topics were selected and each member is responsible for 3 of the topics:
