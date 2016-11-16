@@ -13,5 +13,3 @@
 **11/2/16:** Continued editing Requirements Doc. Added bold face to Glossary terms to make them stand out.
 
 **11/3/16:** Attended writing workshop. Winters somewhat confirmed References can appear in first section of Requirements document. Gantt chart was cleared as acceptable. Talked to Dr. Fuxin about signing off on Requirements document. Dr. Li responded saying he is busy working on a project and could not / can not respond as a result. Need to take printed and finished copy to his office tomorrow for signature. Emailed Requirements document to Dr. Li. Received signed and confirmed copy.
-
-**11/4/16** 
