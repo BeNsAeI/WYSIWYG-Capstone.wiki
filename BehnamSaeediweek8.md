@@ -21,10 +21,33 @@
 	- repeat topics and items
 	- Thank you page & refrences
 - graphical package was decided on and started to create all the required blocks and buttons
+- Meeting with TA:
+	- Formatting of design document
+	- Content of design document
+	- Topics of Design document
+	- 
+- Meeting with our client:
+	- what we have done so far:
+		- Abstract
+		- Problem statement
+		- Requirments document
+		- Technology review
+		- graphics mockup
+		- graphical icons and symbols
+		- Gantt chart
+	- Solid time aand day for weekly meetins for the winter term
+	- Graphics package and visual design decisions
+	- our client's restrictions on the icons, colors, items in menues
+	- any specifications on the graphics package
+	- Clear out ambiguities on the concept of "Layers"
+	- Hard deadlines he might have in mind
+	- Concerns:
+		- Meetings time
+		- More feedback: it is our concern to makesure the project meets our client's expectations
 -
 
 #Encountered Problems:
-- 
+- Latex rendering problems. many files were missing from the package due to the fact that we installed minimum package.
 -
 
 #Possible Demos:
@@ -33,4 +56,4 @@
 
 #Upcomming week plans:
 - Meeting with the group for the document and prezentation preperation
--
+- finish up the graphics package
