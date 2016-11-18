@@ -22,10 +22,20 @@
 	- Thank you page & refrences
 - graphical package was decided on and started to create all the required blocks and buttons
 - Meeting with TA:
-	- Formatting of design document
-	- Content of design document
-	- Topics of Design document
-	- 
+	- Formatting of design document. Tech review and SRS IEEETrans for styling, OUTLINE IS UNIQUE! 1016-2009 standard.
+	- Content of design document: detail of all the concepts, what we invision, use mockups.
+	- Topics of Design document : each write on the topic of tech report assignments. 
+	  requirments that did not get addressed in tech review needs to be addressed here.
+	- Long document. sections 3,4 and 5 are the most important sections
+	- read seperately
+	- haggle which sections are relevant
+	- Progress report presentation:
+		- Practice giving presentation
+		- code review
+		- critical aspects of code
+		- prepare for it ahead of time
+		- abstract, recyclable and reusable
+		- slides to guide the presentation
 - Meeting with our client:
 	- what we have done so far:
 		- Abstract
