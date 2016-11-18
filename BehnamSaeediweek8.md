@@ -45,16 +45,20 @@
 		- graphics mockup
 		- graphical icons and symbols
 		- Gantt chart
-	- Solid time aand day for weekly meetins for the winter term
+	- Solid time and day for weekly meetins for the winter term
+		- every other week + special meetings M-W-F and yime tentetive
 	- Graphics package and visual design decisions
 	- our client's restrictions on the icons, colors, items in menues
 	- any specifications on the graphics package
 	- Clear out ambiguities on the concept of "Layers"
+		- input , output and gradient
+		- Happens in same flow
+		- avoid I/O between layers.
 	- Hard deadlines he might have in mind
 	- Concerns:
 		- Meetings time
 		- More feedback: it is our concern to makesure the project meets our client's expectations
--
+	- student testing!
 
 #Encountered Problems:
 - Latex rendering problems. many files were missing from the package due to the fact that we installed minimum package.
