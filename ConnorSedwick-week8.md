@@ -10,4 +10,5 @@
 
 **11/17/2016:** Class was cancelled. Went to Kelley to work on Design Document.
 
-**11/18/2016:** 
+**11/18/2016:** Met with Dr. Li to discuss current state of project.
+Discussed issues with compile time bottleneck due to massive amount of data required. May need to revise requirements document. Also, will not treat layers as individual files due to issues with data flow. Due to data being on the average amount of gigabytes, we will not be outputting and inputting data as individual files.
