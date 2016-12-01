@@ -4,4 +4,4 @@
 * Create presentation layout and script.
 
 #Work Log:
-**11/27/2016: ** Decided to wait until after break.
+**11/27/2016:** Decided to wait until after break.
