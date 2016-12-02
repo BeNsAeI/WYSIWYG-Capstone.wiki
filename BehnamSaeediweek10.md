@@ -1,11 +1,14 @@
 #Week 10 Achievements:
-- No achievments for this week
+- Mockups finished and added
+- Design Document signed and submitted
+- Powerpoints developed
+- Video produced
 -
 #Encountered Problems:
 - No problems encountered in this week
 - 
 #Possible Demos:
-- No demos available for this week
+- Design Document
 -
 #Upcomming week plans:
 - No plans for the following week.
