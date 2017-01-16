@@ -5,4 +5,5 @@
 * Unable to meet with Dr. Li due to schedule conflicts
 
 # Next Week
-* Meeting with Dr. Li
+* Meet with Dr. Li
+* Meet with TA
