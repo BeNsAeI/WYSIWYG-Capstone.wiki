@@ -3,7 +3,7 @@
 - walked through the detail for some of the material for development
 - reviewd design specifications and requirments for blocks
 
-#Week 3 Acheivments:
+#Week 1 Acheivments:
 - Blocks.py was initiated developed and refiend .
 - Blocks.py contains a class called blocks. Every block in ouyr WYSIWYG is a member of this class
 - Requirment of pur development is each class must have its owwn test case to assure functionality of the program.
