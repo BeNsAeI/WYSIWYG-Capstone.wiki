@@ -7,4 +7,4 @@
 
 #Weekly Goals Met
 * Scheduled meeting with TA for Friday @ 2:15pm
-* Scheduled meeting with Dr. Fuxin Li @ 4:30pm
+* Scheduled meeting with Dr. Fuxin Li for Friday @ 4:30pm
