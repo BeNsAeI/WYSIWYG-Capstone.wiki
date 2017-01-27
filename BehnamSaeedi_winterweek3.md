@@ -8,3 +8,7 @@
 
 #Upcomming week plans:
 - Finish up more modules, incorprate the functional part of GUI into the graphical
+- resolve the team issues
+- Incorporate Collin in more tasks
+- More meetings per week
+- 
