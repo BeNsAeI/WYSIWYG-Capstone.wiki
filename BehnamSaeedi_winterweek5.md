@@ -6,6 +6,18 @@
 - Python can now submit queries to the local DB for saving and parsing purposes. This will be used by the Core and the GUI
 - GUI uses it to store it and the Core uses it to generate the code
 - Meeting with the TA and Client was scheduled for friday 2/10/2017
+- Meeting with TA resolution:
+ - One note is an engineering document
+ - (after table of content) Change logs to describe what changed and why it changed
+ - Document log needs to be updated based on the flow of the project
+ - Video portion:
+  - Watch the old video
+  - writes notes
+  - what you did changed and replaced
+  - Demo the content in the video
+  - Point of alpha release: to show something is being made
+  - Live demo for TA to see how things work
+  - a lot of the video could be recycled
 
 #Possible Demos:
 - ./WYSIWYG
@@ -22,3 +34,4 @@
 - Priority Table
 - Table of IDs
 - Table of priority -> execution table when it was parsed and the parameters were added
+- event handlers
