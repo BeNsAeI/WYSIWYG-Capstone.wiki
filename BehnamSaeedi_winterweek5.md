@@ -36,3 +36,4 @@
 - Table of priority -> execution table when it was parsed and the parameters were added
 - event handlers
 - NO DB, swith all DB to simple save files (using the parser)
+- look into  process craft on Kivy
