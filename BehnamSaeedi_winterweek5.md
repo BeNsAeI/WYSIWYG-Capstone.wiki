@@ -1,7 +1,7 @@
-#Prior to week 1:
+#Prior to week 5:
 - 
 
-#Week 1 Acheivments:
+#Week 5 Acheivments:
 - Th drag functionality done by Connor Sedwick
 - Python can now submit queries to the local DB for saving and parsing purposes. This will be used by the Core and the GUI
 - GUI uses it to store it and the Core uses it to generate the code
