@@ -7,4 +7,5 @@
 
 # Next Week
 * Finals Week, most likely not much progress will be made
+* Presentation
 * Meet with Dr. Li for a quick update before end of term
