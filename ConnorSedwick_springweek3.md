@@ -5,6 +5,6 @@
 # Plans
 * Get Hello World demo working to demonstrate working product.
 
-# Upcomming week plans:
+# Upcoming week plans:
 * Get channels to draw and properly connect between two nodes.
 * Check that blocks connected by channels are in a stack.
