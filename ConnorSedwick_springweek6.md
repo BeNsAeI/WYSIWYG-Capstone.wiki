@@ -7,4 +7,4 @@
 * Connect Methods
 * Get Lines to redraw
 * Complete Progress Report
-*Record video demo
+* Record video demo
