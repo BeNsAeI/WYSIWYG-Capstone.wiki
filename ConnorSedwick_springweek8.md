@@ -3,6 +3,8 @@
 
 # To do:
 * Meet with Prof. Fuxin to discuss progress on project.
+* Do 3 short writing assignments
+* Begin work on final report
 
 # To note:
 * Need to get layering functional
