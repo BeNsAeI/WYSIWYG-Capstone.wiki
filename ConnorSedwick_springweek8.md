@@ -1,5 +1,6 @@
 # Progress:
 * Probe blocks are spawning
+* TensorFlow functions are operational with software
 
 # To do:
 * Meet with Prof. Fuxin to discuss progress on project.
